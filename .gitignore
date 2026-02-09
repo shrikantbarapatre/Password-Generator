@@ -1,0 +1,14 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Compiled output
+out/
+bin/
+*.class
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
